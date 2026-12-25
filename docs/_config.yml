@@ -1,0 +1,8 @@
+title: 大模型 API 价格表
+lang: zh-CN
+url: https://apiprice-club.github.io
+baseurl: /llm-api-prices
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
