@@ -10,12 +10,12 @@ permalink: /deepseek/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1752 | ¥0.405 |
-| [DeepSeek Flash](https://apiprice.club/model/deepseek-flash?utm_source=github&utm_medium=referral) | $0.3 | $1.2 | $0.006 | 1M | 807 | ¥0.0923 |
-| [DeepSeek V3.2](https://apiprice.club/model/deepseek-v3.2?utm_source=github&utm_medium=referral) | $0.28 | $0.4 | $0.028 | 164K | 225 | ¥0.389 |
-| [DeepSeek V3](https://apiprice.club/model/deepseek-v3?utm_source=github&utm_medium=referral) | $0.27 | $1.1 | $0.07 | 66K | 124 | ¥0.174 |
-| [DeepSeek R1](https://apiprice.club/model/deepseek-r1?utm_source=github&utm_medium=referral) | $0.55 | $2.19 | $0.14 | 66K | 106 | ¥0.56 |
-| [DeepSeek Coder](https://apiprice.club/model/deepseek-coder?utm_source=github&utm_medium=referral) | $0.14 | $0.28 | $0.014 | 128K | 20 | ¥0.0375 |
+| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1763 | ¥0.405 |
+| [DeepSeek Flash](https://apiprice.club/model/deepseek-flash?utm_source=github&utm_medium=referral) | $0.3 | $1.2 | $0.006 | 1M | 819 | ¥0.09 |
+| [DeepSeek V3.2](https://apiprice.club/model/deepseek-v3.2?utm_source=github&utm_medium=referral) | $0.28 | $0.4 | $0.028 | 164K | 223 | ¥0.389 |
+| [DeepSeek V3](https://apiprice.club/model/deepseek-v3?utm_source=github&utm_medium=referral) | $0.27 | $1.1 | $0.07 | 66K | 124 | ¥0.17 |
+| [DeepSeek R1](https://apiprice.club/model/deepseek-r1?utm_source=github&utm_medium=referral) | $0.55 | $2.19 | $0.14 | 66K | 108 | ¥0.56 |
+| [DeepSeek Coder](https://apiprice.club/model/deepseek-coder?utm_source=github&utm_medium=referral) | $0.14 | $0.28 | $0.014 | 128K | 21 | ¥0.018 |
 
 每个模型的费用估算和同类对比：[APIPrice · DeepSeek 价格](https://apiprice.club/vendor/deepseek?utm_source=github&utm_medium=referral)
 

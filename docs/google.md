@@ -10,23 +10,23 @@ permalink: /google/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Gemini 4 Carbon](https://apiprice.club/model/gemini-4-carbon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1750 | ¥0.78 |
-| [Gemini 4 Argon](https://apiprice.club/model/gemini-4-argon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1194 | ¥0.76 |
-| [Gemini 4 Neon](https://apiprice.club/model/gemini-4-neon?utm_source=github&utm_medium=referral) | $3 | $15 | $0.15 | 1M | 1803 | ¥0.72 |
-| [Gemini 3.1 Pro Preview](https://apiprice.club/model/gemini-3.1-pro-preview?utm_source=github&utm_medium=referral) | $2 | $12 | $0.2 | 1M | 1032 | ¥0.56 |
-| [Gemini 4 Hydrogen](https://apiprice.club/model/gemini-4-hydrogen?utm_source=github&utm_medium=referral) | $1.5 | $7.5 | $0.075 | 1M | 1843 | ¥0.322 |
-| [Gemini Helium](https://apiprice.club/model/gemini-helium?utm_source=github&utm_medium=referral) | $1.5 | $7.5 | $0.075 | 1M | 785 | ¥0.292 |
-| [Gemini 3.8 Flash](https://apiprice.club/model/gemini-3.8-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 1535 | ¥0.183 |
-| [Gemini 3 Flash Preview](https://apiprice.club/model/gemini-3-flash-preview?utm_source=github&utm_medium=referral) | $0.5 | $3 | $0.05 | 1M | 822 | ¥0.122 |
-| [Gemini 3.5 Flash Lite](https://apiprice.club/model/gemini-3.5-flash-lite?utm_source=github&utm_medium=referral) | $0.3 | $2.5 | $0.03 | 1M | 817 | ¥0.0732 |
-| [Gemini 3.1 Flash Lite Preview](https://apiprice.club/model/gemini-3.1-flash-lite-preview?utm_source=github&utm_medium=referral) | $0.25 | $1.5 | $0.025 | 1M | 481 | ¥0.113 |
-| [Gemini 3.6 Flash](https://apiprice.club/model/gemini-3.6-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 895 | ¥0.27 |
-| [Gemini 3.5 Flash](https://apiprice.club/model/gemini-3.5-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | $0.15 | 1M | 868 | ¥0.45 |
-| [Gemini 3.7 Flash](https://apiprice.club/model/gemini-3.7-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 867 | ¥0.24 |
-| [Gemini 3.1 Flash Lite](https://apiprice.club/model/gemini-3.1-flash-lite?utm_source=github&utm_medium=referral) | $0.25 | $1.5 | $0.025 | 1M | 815 | ¥0.0495 |
-| [Gemini 2.5 Flash Lite](https://apiprice.club/model/gemini-2.5-flash-lite?utm_source=github&utm_medium=referral) | $0.1 | $0.4 | $0.01 | 1M | 401 | ¥0.0345 |
-| [Gemini Omni 1.2 Flash](https://apiprice.club/model/gemini-omni-1.2-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | — | 131K | 60 | ¥0.3 |
-| [Gemini Omni 1.1 Flash](https://apiprice.club/model/gemini-omni-1.1-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | — | 131K | 50 | ¥0.45 |
+| [Gemini 4 Carbon](https://apiprice.club/model/gemini-4-carbon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1760 | ¥0.792 |
+| [Gemini 4 Argon](https://apiprice.club/model/gemini-4-argon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1198 | ¥0.86 |
+| [Gemini 4 Neon](https://apiprice.club/model/gemini-4-neon?utm_source=github&utm_medium=referral) | $3 | $15 | $0.15 | 1M | 1818 | ¥0.711 |
+| [Gemini 3.1 Pro Preview](https://apiprice.club/model/gemini-3.1-pro-preview?utm_source=github&utm_medium=referral) | $2 | $12 | $0.2 | 1M | 1041 | ¥0.56 |
+| [Gemini 4 Hydrogen](https://apiprice.club/model/gemini-4-hydrogen?utm_source=github&utm_medium=referral) | $1.5 | $7.5 | $0.075 | 1M | 1851 | ¥0.315 |
+| [Gemini Helium](https://apiprice.club/model/gemini-helium?utm_source=github&utm_medium=referral) | $1.5 | $7.5 | $0.075 | 1M | 808 | ¥0.297 |
+| [Gemini 3.8 Flash](https://apiprice.club/model/gemini-3.8-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 1530 | ¥0.183 |
+| [Gemini 3 Flash Preview](https://apiprice.club/model/gemini-3-flash-preview?utm_source=github&utm_medium=referral) | $0.5 | $3 | $0.05 | 1M | 824 | ¥0.115 |
+| [Gemini 3.5 Flash Lite](https://apiprice.club/model/gemini-3.5-flash-lite?utm_source=github&utm_medium=referral) | $0.3 | $2.5 | $0.03 | 1M | 825 | ¥0.0732 |
+| [Gemini 3.1 Flash Lite Preview](https://apiprice.club/model/gemini-3.1-flash-lite-preview?utm_source=github&utm_medium=referral) | $0.25 | $1.5 | $0.025 | 1M | 478 | ¥0.15 |
+| [Gemini 3.6 Flash](https://apiprice.club/model/gemini-3.6-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 894 | ¥0.27 |
+| [Gemini 3.7 Flash](https://apiprice.club/model/gemini-3.7-flash?utm_source=github&utm_medium=referral) | $0.75 | $3.75 | $0.075 | 1M | 870 | ¥0.253 |
+| [Gemini 3.5 Flash](https://apiprice.club/model/gemini-3.5-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | $0.15 | 1M | 860 | ¥0.45 |
+| [Gemini 3.1 Flash Lite](https://apiprice.club/model/gemini-3.1-flash-lite?utm_source=github&utm_medium=referral) | $0.25 | $1.5 | $0.025 | 1M | 807 | ¥0.0525 |
+| [Gemini 2.5 Flash Lite](https://apiprice.club/model/gemini-2.5-flash-lite?utm_source=github&utm_medium=referral) | $0.1 | $0.4 | $0.01 | 1M | 389 | ¥0.036 |
+| [Gemini Omni 1.2 Flash](https://apiprice.club/model/gemini-omni-1.2-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | — | 131K | 64 | ¥0.3 |
+| [Gemini Omni 1.1 Flash](https://apiprice.club/model/gemini-omni-1.1-flash?utm_source=github&utm_medium=referral) | $1.5 | $9 | — | 131K | 47 | ¥0.45 |
 | [Gemini 2.5 Pro Preview](https://apiprice.club/model/gemini-2.5-pro-preview?utm_source=github&utm_medium=referral) | $1.25 | $10 | $0.125 | 1M | 4 | ¥0.75 |
 
 每个模型的费用估算和同类对比：[APIPrice · Gemini 价格](https://apiprice.club/vendor/google?utm_source=github&utm_medium=referral)

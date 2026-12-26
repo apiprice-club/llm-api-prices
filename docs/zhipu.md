@@ -10,20 +10,20 @@ permalink: /zhipu/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [GLM-5.4](https://apiprice.club/model/glm-5.4?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1033 | ¥0.511 |
-| [GLM-5.3 Flash](https://apiprice.club/model/glm-5.3-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.5 | $0.03 | 1M | 1677 | ¥0.048 |
-| [GLM-4.5 Air](https://apiprice.club/model/glm-4.5-air?utm_source=github&utm_medium=referral) | $0.2 | $1.1 | — | 128K | 128 | ¥0.12 |
-| [GLM-4.5 X](https://apiprice.club/model/glm-4.5-x?utm_source=github&utm_medium=referral) | $2.2 | $8.9 | — | 128K | 43 | ¥1.54 |
-| [GLM-4.5 Airx](https://apiprice.club/model/glm-4.5-airx?utm_source=github&utm_medium=referral) | $1.1 | $4.5 | — | 128K | 36 | ¥1.2 |
-| [GLM-5.3](https://apiprice.club/model/glm-5.3?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1735 | ¥0.434 |
-| [GLM-5.2](https://apiprice.club/model/glm-5.2?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1293 | ¥0.48 |
-| [GLM-5.1](https://apiprice.club/model/glm-5.1?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 200K | 836 | ¥0.48 |
-| [GLM-5](https://apiprice.club/model/glm-5?utm_source=github&utm_medium=referral) | $1 | $3.2 | $0.2 | 200K | 420 | ¥0.448 |
-| [GLM-4.7](https://apiprice.club/model/glm-4.7?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | $0.11 | 200K | 195 | ¥0.36 |
-| [GLM-4.6](https://apiprice.club/model/glm-4.6?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | $0.11 | 200K | 134 | ¥0.54 |
-| [GLM-4.5](https://apiprice.club/model/glm-4.5?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | — | 128K | 100 | ¥0.8 |
-| [GLM-5v Turbo](https://apiprice.club/model/glm-5v-turbo?utm_source=github&utm_medium=referral) | $1.2 | $4 | $0.24 | 200K | 97 | ¥0.3 |
-| [GLM-4.5v](https://apiprice.club/model/glm-4.5v?utm_source=github&utm_medium=referral) | $0.6 | $1.8 | — | 128K | 39 | ¥0.592 |
+| [GLM-5.4](https://apiprice.club/model/glm-5.4?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1029 | ¥0.544 |
+| [GLM-5.3 Flash](https://apiprice.club/model/glm-5.3-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.5 | $0.03 | 1M | 1671 | ¥0.048 |
+| [GLM-4.5 Air](https://apiprice.club/model/glm-4.5-air?utm_source=github&utm_medium=referral) | $0.2 | $1.1 | — | 128K | 124 | ¥0.114 |
+| [GLM-4.5 X](https://apiprice.club/model/glm-4.5-x?utm_source=github&utm_medium=referral) | $2.2 | $8.9 | — | 128K | 42 | ¥1.54 |
+| [GLM-4.5 Airx](https://apiprice.club/model/glm-4.5-airx?utm_source=github&utm_medium=referral) | $1.1 | $4.5 | — | 128K | 35 | ¥1.2 |
+| [GLM-5.3](https://apiprice.club/model/glm-5.3?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1722 | ¥0.434 |
+| [GLM-5.2](https://apiprice.club/model/glm-5.2?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1273 | ¥0.48 |
+| [GLM-5.1](https://apiprice.club/model/glm-5.1?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 200K | 824 | ¥0.52 |
+| [GLM-5](https://apiprice.club/model/glm-5?utm_source=github&utm_medium=referral) | $1 | $3.2 | $0.2 | 200K | 415 | ¥0.5 |
+| [GLM-4.7](https://apiprice.club/model/glm-4.7?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | $0.11 | 200K | 190 | ¥0.3 |
+| [GLM-4.6](https://apiprice.club/model/glm-4.6?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | $0.11 | 200K | 132 | ¥0.525 |
+| [GLM-4.5](https://apiprice.club/model/glm-4.5?utm_source=github&utm_medium=referral) | $0.6 | $2.2 | — | 128K | 98 | ¥0.63 |
+| [GLM-5v Turbo](https://apiprice.club/model/glm-5v-turbo?utm_source=github&utm_medium=referral) | $1.2 | $4 | $0.24 | 200K | 95 | ¥0.275 |
+| [GLM-4.5v](https://apiprice.club/model/glm-4.5v?utm_source=github&utm_medium=referral) | $0.6 | $1.8 | — | 128K | 38 | ¥0.592 |
 | [GLM-5 Code](https://apiprice.club/model/glm-5-code?utm_source=github&utm_medium=referral) | $1.2 | $5 | $0.3 | 200K | 2 | ¥548 |
 | [GLM-4 32b 0414 128k](https://apiprice.club/model/glm-4-32b-0414-128k?utm_source=github&utm_medium=referral) | $0.1 | $0.1 | — | 128K | — | — |
 
