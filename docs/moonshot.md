@@ -10,11 +10,11 @@ permalink: /moonshot/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1658 | ¥0.9 |
-| [Kimi K3.1 Pro](https://apiprice.club/model/kimi-k3.1-pro?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 1416 | ¥0.63 |
-| [Kimi K2.7 Code](https://apiprice.club/model/kimi-k2.7-code?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.19 | 262K | 857 | ¥0.39 |
-| [Kimi K3.1 Pro Highspeed](https://apiprice.club/model/kimi-k3.1-pro-highspeed?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 417 | ¥2 |
-| [Kimi K2.6](https://apiprice.club/model/kimi-k2.6?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.16 | 262K | 725 | ¥0.475 |
+| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1659 | ¥0.9 |
+| [Kimi K3.1 Pro](https://apiprice.club/model/kimi-k3.1-pro?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 1417 | ¥0.63 |
+| [Kimi K2.7 Code](https://apiprice.club/model/kimi-k2.7-code?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.19 | 262K | 851 | ¥0.39 |
+| [Kimi K3.1 Pro Highspeed](https://apiprice.club/model/kimi-k3.1-pro-highspeed?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 416 | ¥2 |
+| [Kimi K2.6](https://apiprice.club/model/kimi-k2.6?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.16 | 262K | 727 | ¥0.456 |
 
 每个模型的费用估算和同类对比：[APIPrice · Kimi 价格](https://apiprice.club/vendor/moonshot?utm_source=github&utm_medium=referral)
 

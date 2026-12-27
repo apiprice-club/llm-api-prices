@@ -2,7 +2,7 @@
   "source": "APIPrice",
   "url": "https://apiprice.club/",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-27T02:03:32.192Z",
+  "updated_at": "2026-12-27T13:39:48.713Z",
   "unit": "USD per 1M tokens",
   "models": [
     {
@@ -31,7 +31,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-17T18:47:20.513Z",
       "page": "https://apiprice.club/model/gpt-6.2-sol",
-      "relay_listed_sites": 2667,
+      "relay_listed_sites": 2666,
       "relay_min_input_cny": 0.11,
       "relay_min_output_cny": 0.55
     },
@@ -46,7 +46,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-27T03:52:55.347Z",
       "page": "https://apiprice.club/model/gpt-6.1-terra",
-      "relay_listed_sites": 2115,
+      "relay_listed_sites": 2110,
       "relay_min_input_cny": 0.06,
       "relay_min_output_cny": 0.3
     },
@@ -61,7 +61,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.4-mini",
-      "relay_listed_sites": 832,
+      "relay_listed_sites": 834,
       "relay_min_input_cny": 0.0743,
       "relay_min_output_cny": 0.4455
     },
@@ -76,7 +76,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-6-luna",
-      "relay_listed_sites": 1593,
+      "relay_listed_sites": 1592,
       "relay_min_input_cny": 0.011,
       "relay_min_output_cny": 0.055
     },
@@ -91,9 +91,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-01T11:49:25.052Z",
       "page": "https://apiprice.club/model/gpt-5.6",
-      "relay_listed_sites": 594,
+      "relay_listed_sites": 596,
       "relay_min_input_cny": 0.3,
-      "relay_min_output_cny": 1.5
+      "relay_min_output_cny": 1.2
     },
     {
       "id": "gpt-5.3-codex",
@@ -106,7 +106,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.3-codex",
-      "relay_listed_sites": 411,
+      "relay_listed_sites": 414,
       "relay_min_input_cny": 0.2625,
       "relay_min_output_cny": 2.1
     },
@@ -121,9 +121,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.4-nano",
-      "relay_listed_sites": 382,
-      "relay_min_input_cny": 0.055,
-      "relay_min_output_cny": 0.3438
+      "relay_listed_sites": 387,
+      "relay_min_input_cny": 0.0528,
+      "relay_min_output_cny": 0.33
     },
     {
       "id": "gpt-5.1-codex-max",
@@ -141,6 +141,21 @@
       "relay_min_output_cny": 1.2
     },
     {
+      "id": "gpt-5.1-codex-mini",
+      "name": "GPT-5.1 Codex Mini",
+      "vendor": "openai",
+      "input_usd": 0.25,
+      "output_usd": 2,
+      "cache_read_usd": 0.03,
+      "context_tokens": 400000,
+      "usd_cny": 6.690327,
+      "changed_at": "2026-10-26T09:15:20.910Z",
+      "page": "https://apiprice.club/model/gpt-5.1-codex-mini",
+      "relay_listed_sites": 172,
+      "relay_min_input_cny": 0.045,
+      "relay_min_output_cny": 0.36
+    },
+    {
       "id": "gpt-5.5-pro",
       "name": "GPT-5.5 Pro",
       "vendor": "openai",
@@ -156,21 +171,6 @@
       "relay_min_output_cny": 14.4
     },
     {
-      "id": "gpt-5.1-codex-mini",
-      "name": "GPT-5.1 Codex Mini",
-      "vendor": "openai",
-      "input_usd": 0.25,
-      "output_usd": 2,
-      "cache_read_usd": 0.03,
-      "context_tokens": 400000,
-      "usd_cny": 6.690327,
-      "changed_at": "2026-10-26T09:15:20.910Z",
-      "page": "https://apiprice.club/model/gpt-5.1-codex-mini",
-      "relay_listed_sites": 171,
-      "relay_min_input_cny": 0.0425,
-      "relay_min_output_cny": 0.34
-    },
-    {
       "id": "gpt-5.2-chat",
       "name": "GPT-5.2 Chat",
       "vendor": "openai",
@@ -181,7 +181,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.2-chat",
-      "relay_listed_sites": 50,
+      "relay_listed_sites": 51,
       "relay_min_input_cny": 1.225,
       "relay_min_output_cny": 9.8
     },
@@ -216,6 +216,21 @@
       "relay_min_output_cny": 2
     },
     {
+      "id": "gpt-6.2-astra-law",
+      "name": "GPT-6.2 Astra Law",
+      "vendor": "openai",
+      "input_usd": 8,
+      "output_usd": 40,
+      "cache_read_usd": 0.4,
+      "context_tokens": 922000,
+      "usd_cny": 6.690327,
+      "changed_at": "2026-11-18T02:01:10.751Z",
+      "page": "https://apiprice.club/model/gpt-6.2-astra-law",
+      "relay_listed_sites": 20,
+      "relay_min_input_cny": 0.24,
+      "relay_min_output_cny": 1.2
+    },
+    {
       "id": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "vendor": "openai",
@@ -226,7 +241,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-6-astra",
-      "relay_listed_sites": 2814,
+      "relay_listed_sites": 2812,
       "relay_min_input_cny": 0.55,
       "relay_min_output_cny": 2.75
     },
@@ -241,7 +256,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-6.1-sol",
-      "relay_listed_sites": 2774,
+      "relay_listed_sites": 2769,
       "relay_min_input_cny": 0.11,
       "relay_min_output_cny": 0.55
     },
@@ -256,7 +271,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-6-sol",
-      "relay_listed_sites": 2662,
+      "relay_listed_sites": 2658,
       "relay_min_input_cny": 0.11,
       "relay_min_output_cny": 0.55
     },
@@ -271,7 +286,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-01T11:49:25.052Z",
       "page": "https://apiprice.club/model/gpt-5.6-sol",
-      "relay_listed_sites": 2626,
+      "relay_listed_sites": 2642,
       "relay_min_input_cny": 0.288,
       "relay_min_output_cny": 1.728
     },
@@ -286,7 +301,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-17T18:47:20.513Z",
       "page": "https://apiprice.club/model/gpt-6.2-astra",
-      "relay_listed_sites": 2618,
+      "relay_listed_sites": 2617,
       "relay_min_input_cny": 0.4118,
       "relay_min_output_cny": 2.0591
     },
@@ -301,7 +316,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.6-terra",
-      "relay_listed_sites": 2415,
+      "relay_listed_sites": 2427,
       "relay_min_input_cny": 0.12,
       "relay_min_output_cny": 0.6
     },
@@ -316,7 +331,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.6-luna",
-      "relay_listed_sites": 1700,
+      "relay_listed_sites": 1712,
       "relay_min_input_cny": 0.022,
       "relay_min_output_cny": 0.12
     },
@@ -331,7 +346,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.5",
-      "relay_listed_sites": 1330,
+      "relay_listed_sites": 1327,
       "relay_min_input_cny": 0.4,
       "relay_min_output_cny": 2
     },
@@ -346,7 +361,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.4",
-      "relay_listed_sites": 971,
+      "relay_listed_sites": 973,
       "relay_min_input_cny": 0.225,
       "relay_min_output_cny": 1.35
     },
@@ -361,9 +376,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.2",
-      "relay_listed_sites": 635,
-      "relay_min_input_cny": 0.2363,
-      "relay_min_output_cny": 1.89
+      "relay_listed_sites": 636,
+      "relay_min_input_cny": 0.2275,
+      "relay_min_output_cny": 1.82
     },
     {
       "id": "gpt-4o",
@@ -376,7 +391,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-4o",
-      "relay_listed_sites": 523,
+      "relay_listed_sites": 521,
       "relay_min_input_cny": 0.375,
       "relay_min_output_cny": 1.5
     },
@@ -391,7 +406,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-4o-mini",
-      "relay_listed_sites": 484,
+      "relay_listed_sites": 487,
       "relay_min_input_cny": 0.0495,
       "relay_min_output_cny": 0.198
     },
@@ -406,7 +421,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-4.1",
-      "relay_listed_sites": 478,
+      "relay_listed_sites": 477,
       "relay_min_input_cny": 0.55,
       "relay_min_output_cny": 2.2
     },
@@ -421,7 +436,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-4.1-mini",
-      "relay_listed_sites": 451,
+      "relay_listed_sites": 454,
       "relay_min_input_cny": 0.072,
       "relay_min_output_cny": 0.288
     },
@@ -436,9 +451,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.1",
-      "relay_listed_sites": 443,
-      "relay_min_input_cny": 0.1625,
-      "relay_min_output_cny": 1.3
+      "relay_listed_sites": 447,
+      "relay_min_input_cny": 0.15,
+      "relay_min_output_cny": 1.2
     },
     {
       "id": "gpt-5",
@@ -451,7 +466,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5",
-      "relay_listed_sites": 385,
+      "relay_listed_sites": 388,
       "relay_min_input_cny": 0.5,
       "relay_min_output_cny": 4
     },
@@ -466,7 +481,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-12T08:08:00.633Z",
       "page": "https://apiprice.club/model/gpt-5-mini",
-      "relay_listed_sites": 380,
+      "relay_listed_sites": 382,
       "relay_min_input_cny": 0.15,
       "relay_min_output_cny": 1.2
     },
@@ -511,7 +526,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.4-pro",
-      "relay_listed_sites": 289,
+      "relay_listed_sites": 292,
       "relay_min_input_cny": 9,
       "relay_min_output_cny": 54
     },
@@ -526,7 +541,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.2-codex",
-      "relay_listed_sites": 228,
+      "relay_listed_sites": 229,
       "relay_min_input_cny": 0.14,
       "relay_min_output_cny": 1.12
     },
@@ -541,7 +556,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.2-pro",
-      "relay_listed_sites": 203,
+      "relay_listed_sites": 206,
       "relay_min_input_cny": 1.625,
       "relay_min_output_cny": 11.05
     },
@@ -556,7 +571,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.1-codex",
-      "relay_listed_sites": 199,
+      "relay_listed_sites": 200,
       "relay_min_input_cny": 0.15,
       "relay_min_output_cny": 1.2
     },
@@ -591,21 +606,6 @@
       "relay_min_output_cny": 0.5
     },
     {
-      "id": "gpt-6.2-astra-law",
-      "name": "GPT-6.2 Astra Law",
-      "vendor": "openai",
-      "input_usd": 8,
-      "output_usd": 40,
-      "cache_read_usd": 0.4,
-      "context_tokens": 922000,
-      "usd_cny": 6.690327,
-      "changed_at": "2026-11-18T02:01:10.751Z",
-      "page": "https://apiprice.club/model/gpt-6.2-astra-law",
-      "relay_listed_sites": 18,
-      "relay_min_input_cny": 0.24,
-      "relay_min_output_cny": 1.2
-    },
-    {
       "id": "gpt-5.6-cyber",
       "name": "GPT-5.6 Cyber",
       "vendor": "openai",
@@ -616,7 +616,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.6-cyber",
-      "relay_listed_sites": 17,
+      "relay_listed_sites": 18,
       "relay_min_input_cny": 0.625,
       "relay_min_output_cny": 3.75
     },
@@ -631,7 +631,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-16T07:53:18.247Z",
       "page": "https://apiprice.club/model/gpt-6.3-astra-healthcare",
-      "relay_listed_sites": 16,
+      "relay_listed_sites": 17,
       "relay_min_input_cny": 0.4,
       "relay_min_output_cny": 2
     },
@@ -646,7 +646,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gpt-5.5-cyber",
-      "relay_listed_sites": 13,
+      "relay_listed_sites": 14,
       "relay_min_input_cny": 0.625,
       "relay_min_output_cny": 3.75
     },
@@ -661,7 +661,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-16T07:53:18.247Z",
       "page": "https://apiprice.club/model/gpt-6-luna-healthcare",
-      "relay_listed_sites": 13,
+      "relay_listed_sites": 14,
       "relay_min_input_cny": 0.005,
       "relay_min_output_cny": 0.025
     },
@@ -676,7 +676,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-16T07:53:18.247Z",
       "page": "https://apiprice.club/model/gpt-6.1-terra-healthcare",
-      "relay_listed_sites": 13,
+      "relay_listed_sites": 14,
       "relay_min_input_cny": 0.05,
       "relay_min_output_cny": 0.25
     },
@@ -691,7 +691,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-01T01:03:54.134Z",
       "page": "https://apiprice.club/model/gpt-6-astra-law",
-      "relay_listed_sites": 12,
+      "relay_listed_sites": 13,
       "relay_min_input_cny": 0.5,
       "relay_min_output_cny": 2.5
     },
@@ -706,9 +706,24 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-19T06:47:38.609Z",
       "page": "https://apiprice.club/model/gpt-6-rosalind",
-      "relay_listed_sites": 12,
+      "relay_listed_sites": 13,
       "relay_min_input_cny": 0.5,
       "relay_min_output_cny": 2.5
+    },
+    {
+      "id": "gpt-5.5-cyber-preview",
+      "name": "GPT-5.5 Cyber Preview",
+      "vendor": "openai",
+      "input_usd": 12.5,
+      "output_usd": 75,
+      "cache_read_usd": 1.25,
+      "context_tokens": null,
+      "usd_cny": 6.690327,
+      "changed_at": "2026-10-26T09:15:20.910Z",
+      "page": "https://apiprice.club/model/gpt-5.5-cyber-preview",
+      "relay_listed_sites": 12,
+      "relay_min_input_cny": 0.625,
+      "relay_min_output_cny": 3.75
     },
     {
       "id": "gpt-rosalind-discovery",
@@ -726,21 +741,6 @@
       "relay_min_output_cny": 1.25
     },
     {
-      "id": "gpt-5.5-cyber-preview",
-      "name": "GPT-5.5 Cyber Preview",
-      "vendor": "openai",
-      "input_usd": 12.5,
-      "output_usd": 75,
-      "cache_read_usd": 1.25,
-      "context_tokens": null,
-      "usd_cny": 6.690327,
-      "changed_at": "2026-10-26T09:15:20.910Z",
-      "page": "https://apiprice.club/model/gpt-5.5-cyber-preview",
-      "relay_listed_sites": 11,
-      "relay_min_input_cny": 0.625,
-      "relay_min_output_cny": 3.75
-    },
-    {
       "id": "gpt-6-cyber",
       "name": "GPT-6 Cyber",
       "vendor": "openai",
@@ -751,7 +751,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-06T02:49:38.612Z",
       "page": "https://apiprice.club/model/gpt-6-cyber",
-      "relay_listed_sites": 10,
+      "relay_listed_sites": 11,
       "relay_min_input_cny": 1,
       "relay_min_output_cny": 5
     },
@@ -781,9 +781,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-22T00:40:46.888Z",
       "page": "https://apiprice.club/model/gpt-6.2-cyber",
-      "relay_listed_sites": 0,
-      "relay_min_input_cny": null,
-      "relay_min_output_cny": null
+      "relay_listed_sites": 1,
+      "relay_min_input_cny": 3.6,
+      "relay_min_output_cny": 18
     },
     {
       "id": "gpt-6.3-astra-law",
@@ -796,9 +796,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-22T00:40:46.888Z",
       "page": "https://apiprice.club/model/gpt-6.3-astra-law",
-      "relay_listed_sites": 0,
-      "relay_min_input_cny": null,
-      "relay_min_output_cny": null
+      "relay_listed_sites": 1,
+      "relay_min_input_cny": 0.72,
+      "relay_min_output_cny": 3.6
     },
     {
       "id": "claude-fable-5-2",
@@ -811,7 +811,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-10T02:11:13.706Z",
       "page": "https://apiprice.club/model/claude-fable-5-2",
-      "relay_listed_sites": 2060,
+      "relay_listed_sites": 2064,
       "relay_min_input_cny": 1.92,
       "relay_min_output_cny": 9.6
     },
@@ -826,9 +826,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-22T00:40:46.888Z",
       "page": "https://apiprice.club/model/claude-opus-5-6",
-      "relay_listed_sites": 1565,
-      "relay_min_input_cny": 0.8955,
-      "relay_min_output_cny": 4.4776
+      "relay_listed_sites": 1575,
+      "relay_min_input_cny": 0.8824,
+      "relay_min_output_cny": 4.4117
     },
     {
       "id": "claude-sonnet-5-6",
@@ -841,9 +841,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-22T00:40:46.888Z",
       "page": "https://apiprice.club/model/claude-sonnet-5-6",
-      "relay_listed_sites": 1523,
-      "relay_min_input_cny": 0.4412,
-      "relay_min_output_cny": 2.2059
+      "relay_listed_sites": 1533,
+      "relay_min_input_cny": 0.438,
+      "relay_min_output_cny": 2.19
     },
     {
       "id": "claude-haiku-5-5",
@@ -871,7 +871,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-11T03:43:54.580Z",
       "page": "https://apiprice.club/model/claude-mythos-5-2",
-      "relay_listed_sites": 154,
+      "relay_listed_sites": 157,
       "relay_min_input_cny": 0.96,
       "relay_min_output_cny": 4.8
     },
@@ -901,7 +901,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-5-5",
-      "relay_listed_sites": 2493,
+      "relay_listed_sites": 2494,
       "relay_min_input_cny": 0.6,
       "relay_min_output_cny": 2.5
     },
@@ -931,9 +931,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-4-8",
-      "relay_listed_sites": 2441,
-      "relay_min_input_cny": 0.835,
-      "relay_min_output_cny": 4.175
+      "relay_listed_sites": 2439,
+      "relay_min_input_cny": 0.816,
+      "relay_min_output_cny": 4.08
     },
     {
       "id": "claude-fable-5",
@@ -946,7 +946,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-fable-5",
-      "relay_listed_sites": 2355,
+      "relay_listed_sites": 2358,
       "relay_min_input_cny": 1.8,
       "relay_min_output_cny": 7.5
     },
@@ -961,9 +961,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-sonnet-5-5",
-      "relay_listed_sites": 2348,
-      "relay_min_input_cny": 0.3,
-      "relay_min_output_cny": 1.5
+      "relay_listed_sites": 2352,
+      "relay_min_input_cny": 0.31,
+      "relay_min_output_cny": 1.55
     },
     {
       "id": "claude-opus-4-6",
@@ -976,7 +976,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-4-6",
-      "relay_listed_sites": 2339,
+      "relay_listed_sites": 2337,
       "relay_min_input_cny": 0.9,
       "relay_min_output_cny": 4.5
     },
@@ -991,7 +991,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-4-7",
-      "relay_listed_sites": 2337,
+      "relay_listed_sites": 2336,
       "relay_min_input_cny": 0.775,
       "relay_min_output_cny": 3.875
     },
@@ -1006,9 +1006,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-sonnet-4-6",
-      "relay_listed_sites": 2284,
-      "relay_min_input_cny": 0.465,
-      "relay_min_output_cny": 2.325
+      "relay_listed_sites": 2279,
+      "relay_min_input_cny": 0.456,
+      "relay_min_output_cny": 2.28
     },
     {
       "id": "claude-fable-5-1",
@@ -1021,7 +1021,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-fable-5-1",
-      "relay_listed_sites": 2224,
+      "relay_listed_sites": 2228,
       "relay_min_input_cny": 2.1,
       "relay_min_output_cny": 10.5
     },
@@ -1052,8 +1052,8 @@
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-4-5",
       "relay_listed_sites": 932,
-      "relay_min_input_cny": 0.75,
-      "relay_min_output_cny": 3.75
+      "relay_min_input_cny": 0.7463,
+      "relay_min_output_cny": 3.7313
     },
     {
       "id": "claude-sonnet-4-5",
@@ -1066,7 +1066,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-sonnet-4-5",
-      "relay_listed_sites": 916,
+      "relay_listed_sites": 915,
       "relay_min_input_cny": 0.27,
       "relay_min_output_cny": 1.35
     },
@@ -1096,9 +1096,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-mythos-5-1",
-      "relay_listed_sites": 62,
-      "relay_min_input_cny": 0.9,
-      "relay_min_output_cny": 4.5
+      "relay_listed_sites": 67,
+      "relay_min_input_cny": 1,
+      "relay_min_output_cny": 5
     },
     {
       "id": "claude-opus-4-1",
@@ -1111,7 +1111,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/claude-opus-4-1",
-      "relay_listed_sites": 61,
+      "relay_listed_sites": 56,
       "relay_min_input_cny": 1.8,
       "relay_min_output_cny": 9
     },
@@ -1141,9 +1141,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-01T00:47:10.244Z",
       "page": "https://apiprice.club/model/gemini-4-carbon",
-      "relay_listed_sites": 1780,
-      "relay_min_input_cny": 0.84,
-      "relay_min_output_cny": 4.2
+      "relay_listed_sites": 1782,
+      "relay_min_input_cny": 0.8214,
+      "relay_min_output_cny": 4.1072
     },
     {
       "id": "gemini-4-argon",
@@ -1156,7 +1156,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-01T00:47:10.244Z",
       "page": "https://apiprice.club/model/gemini-4-argon",
-      "relay_listed_sites": 1204,
+      "relay_listed_sites": 1207,
       "relay_min_input_cny": 0.86,
       "relay_min_output_cny": 4.3
     },
@@ -1171,9 +1171,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-19T06:47:38.609Z",
       "page": "https://apiprice.club/model/gemini-4-neon",
-      "relay_listed_sites": 1835,
-      "relay_min_input_cny": 0.72,
-      "relay_min_output_cny": 3.6
+      "relay_listed_sites": 1839,
+      "relay_min_input_cny": 0.7245,
+      "relay_min_output_cny": 3.6225
     },
     {
       "id": "gemini-3.1-pro-preview",
@@ -1201,7 +1201,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-13T03:54:09.309Z",
       "page": "https://apiprice.club/model/gemini-4-hydrogen",
-      "relay_listed_sites": 1875,
+      "relay_listed_sites": 1882,
       "relay_min_input_cny": 0.33,
       "relay_min_output_cny": 1.65
     },
@@ -1231,7 +1231,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3.8-flash",
-      "relay_listed_sites": 1545,
+      "relay_listed_sites": 1539,
       "relay_min_input_cny": 0.1831,
       "relay_min_output_cny": 0.9155
     },
@@ -1246,7 +1246,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3-flash-preview",
-      "relay_listed_sites": 833,
+      "relay_listed_sites": 834,
       "relay_min_input_cny": 0.105,
       "relay_min_output_cny": 0.63
     },
@@ -1261,9 +1261,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3.5-flash-lite",
-      "relay_listed_sites": 826,
-      "relay_min_input_cny": 0.069,
-      "relay_min_output_cny": 0.575
+      "relay_listed_sites": 832,
+      "relay_min_input_cny": 0.063,
+      "relay_min_output_cny": 0.525
     },
     {
       "id": "gemini-3.1-flash-lite-preview",
@@ -1276,7 +1276,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3.1-flash-lite-preview",
-      "relay_listed_sites": 482,
+      "relay_listed_sites": 481,
       "relay_min_input_cny": 0.15,
       "relay_min_output_cny": 0.9
     },
@@ -1291,22 +1291,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3.6-flash",
-      "relay_listed_sites": 891,
-      "relay_min_input_cny": 0.27,
-      "relay_min_output_cny": 1.35
-    },
-    {
-      "id": "gemini-3.7-flash",
-      "name": "Gemini 3.7 Flash",
-      "vendor": "google",
-      "input_usd": 0.75,
-      "output_usd": 3.75,
-      "cache_read_usd": 0.075,
-      "context_tokens": 1048576,
-      "usd_cny": 6.690327,
-      "changed_at": "2026-10-26T09:15:20.910Z",
-      "page": "https://apiprice.club/model/gemini-3.7-flash",
-      "relay_listed_sites": 872,
+      "relay_listed_sites": 895,
       "relay_min_input_cny": 0.27,
       "relay_min_output_cny": 1.35
     },
@@ -1326,6 +1311,21 @@
       "relay_min_output_cny": 2.25
     },
     {
+      "id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "vendor": "google",
+      "input_usd": 0.75,
+      "output_usd": 3.75,
+      "cache_read_usd": 0.075,
+      "context_tokens": 1048576,
+      "usd_cny": 6.690327,
+      "changed_at": "2026-10-26T09:15:20.910Z",
+      "page": "https://apiprice.club/model/gemini-3.7-flash",
+      "relay_listed_sites": 866,
+      "relay_min_input_cny": 0.27,
+      "relay_min_output_cny": 1.35
+    },
+    {
       "id": "gemini-3.1-flash-lite",
       "name": "Gemini 3.1 Flash Lite",
       "vendor": "google",
@@ -1336,9 +1336,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-3.1-flash-lite",
-      "relay_listed_sites": 811,
-      "relay_min_input_cny": 0.0525,
-      "relay_min_output_cny": 0.315
+      "relay_listed_sites": 812,
+      "relay_min_input_cny": 0.0495,
+      "relay_min_output_cny": 0.297
     },
     {
       "id": "gemini-2.5-flash-lite",
@@ -1351,7 +1351,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/gemini-2.5-flash-lite",
-      "relay_listed_sites": 395,
+      "relay_listed_sites": 396,
       "relay_min_input_cny": 0.036,
       "relay_min_output_cny": 0.144
     },
@@ -1411,9 +1411,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.7",
-      "relay_listed_sites": 1575,
-      "relay_min_input_cny": 0.1765,
-      "relay_min_output_cny": 0.5294
+      "relay_listed_sites": 1581,
+      "relay_min_input_cny": 0.18,
+      "relay_min_output_cny": 0.36
     },
     {
       "id": "grok-4.20-0309-non-reasoning",
@@ -1426,7 +1426,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.20-0309-non-reasoning",
-      "relay_listed_sites": 266,
+      "relay_listed_sites": 274,
       "relay_min_input_cny": 0.2,
       "relay_min_output_cny": 0.003
     },
@@ -1441,7 +1441,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.20-0309-reasoning",
-      "relay_listed_sites": 261,
+      "relay_listed_sites": 269,
       "relay_min_input_cny": 0.225,
       "relay_min_output_cny": 0.45
     },
@@ -1501,7 +1501,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.6",
-      "relay_listed_sites": 1621,
+      "relay_listed_sites": 1629,
       "relay_min_input_cny": 0.176,
       "relay_min_output_cny": 0.44
     },
@@ -1516,7 +1516,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.5",
-      "relay_listed_sites": 1471,
+      "relay_listed_sites": 1474,
       "relay_min_input_cny": 0.1765,
       "relay_min_output_cny": 0.5294
     },
@@ -1531,7 +1531,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/grok-4.3",
-      "relay_listed_sites": 499,
+      "relay_listed_sites": 509,
       "relay_min_input_cny": 0.1,
       "relay_min_output_cny": 0.2
     },
@@ -1561,7 +1561,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/deepseek-v4-pro",
-      "relay_listed_sites": 1780,
+      "relay_listed_sites": 1787,
       "relay_min_input_cny": 0.405,
       "relay_min_output_cny": 1.215
     },
@@ -1591,7 +1591,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/deepseek-v3.2",
-      "relay_listed_sites": 226,
+      "relay_listed_sites": 229,
       "relay_min_input_cny": 0.3885,
       "relay_min_output_cny": 0.588
     },
@@ -1606,7 +1606,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/deepseek-v3",
-      "relay_listed_sites": 122,
+      "relay_listed_sites": 124,
       "relay_min_input_cny": 0.2,
       "relay_min_output_cny": 0.8
     },
@@ -1621,7 +1621,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/deepseek-r1",
-      "relay_listed_sites": 106,
+      "relay_listed_sites": 108,
       "relay_min_input_cny": 0.7,
       "relay_min_output_cny": 2.4
     },
@@ -1651,7 +1651,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/kimi-k3",
-      "relay_listed_sites": 1658,
+      "relay_listed_sites": 1659,
       "relay_min_input_cny": 0.9,
       "relay_min_output_cny": 4.5
     },
@@ -1666,7 +1666,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-29T00:33:17.955Z",
       "page": "https://apiprice.club/model/kimi-k3.1-pro",
-      "relay_listed_sites": 1416,
+      "relay_listed_sites": 1417,
       "relay_min_input_cny": 0.63,
       "relay_min_output_cny": 3.15
     },
@@ -1681,7 +1681,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/kimi-k2.7-code",
-      "relay_listed_sites": 857,
+      "relay_listed_sites": 851,
       "relay_min_input_cny": 0.39,
       "relay_min_output_cny": 1.62
     },
@@ -1696,7 +1696,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-08T02:23:07.139Z",
       "page": "https://apiprice.club/model/kimi-k3.1-pro-highspeed",
-      "relay_listed_sites": 417,
+      "relay_listed_sites": 416,
       "relay_min_input_cny": 2,
       "relay_min_output_cny": 10
     },
@@ -1711,9 +1711,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/kimi-k2.6",
-      "relay_listed_sites": 725,
-      "relay_min_input_cny": 0.475,
-      "relay_min_output_cny": 2
+      "relay_listed_sites": 727,
+      "relay_min_input_cny": 0.456,
+      "relay_min_output_cny": 1.92
     },
     {
       "id": "glm-5.4",
@@ -1726,7 +1726,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-12T08:08:00.633Z",
       "page": "https://apiprice.club/model/glm-5.4",
-      "relay_listed_sites": 1034,
+      "relay_listed_sites": 1041,
       "relay_min_input_cny": 0.5479,
       "relay_min_output_cny": 1.9178
     },
@@ -1801,7 +1801,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-5.3",
-      "relay_listed_sites": 1735,
+      "relay_listed_sites": 1740,
       "relay_min_input_cny": 0.434,
       "relay_min_output_cny": 1.364
     },
@@ -1816,7 +1816,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-5.2",
-      "relay_listed_sites": 1276,
+      "relay_listed_sites": 1278,
       "relay_min_input_cny": 0.48,
       "relay_min_output_cny": 1.68
     },
@@ -1831,9 +1831,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-5.1",
-      "relay_listed_sites": 828,
-      "relay_min_input_cny": 0.52,
-      "relay_min_output_cny": 1.82
+      "relay_listed_sites": 832,
+      "relay_min_input_cny": 0.49,
+      "relay_min_output_cny": 1.54
     },
     {
       "id": "glm-5",
@@ -1846,7 +1846,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-5",
-      "relay_listed_sites": 422,
+      "relay_listed_sites": 425,
       "relay_min_input_cny": 0.5,
       "relay_min_output_cny": 0.5
     },
@@ -1861,9 +1861,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-4.7",
-      "relay_listed_sites": 190,
-      "relay_min_input_cny": 0.32,
-      "relay_min_output_cny": 1.28
+      "relay_listed_sites": 192,
+      "relay_min_input_cny": 0.3,
+      "relay_min_output_cny": 1.1
     },
     {
       "id": "glm-4.6",
@@ -1876,7 +1876,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/glm-4.6",
-      "relay_listed_sites": 131,
+      "relay_listed_sites": 133,
       "relay_min_input_cny": 0.54,
       "relay_min_output_cny": 1.98
     },
@@ -1907,8 +1907,8 @@
       "changed_at": "2026-10-30T13:35:31.717Z",
       "page": "https://apiprice.club/model/glm-5v-turbo",
       "relay_listed_sites": 93,
-      "relay_min_input_cny": 0.275,
-      "relay_min_output_cny": 1.21
+      "relay_min_input_cny": 0.3,
+      "relay_min_output_cny": 1.32
     },
     {
       "id": "glm-4.5v",
@@ -1966,7 +1966,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-11-18T02:01:10.751Z",
       "page": "https://apiprice.club/model/qwen4-max",
-      "relay_listed_sites": 693,
+      "relay_listed_sites": 695,
       "relay_min_input_cny": 0.42,
       "relay_min_output_cny": 1.26
     },
@@ -1981,7 +1981,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/qwen3.8-flash",
-      "relay_listed_sites": 764,
+      "relay_listed_sites": 761,
       "relay_min_input_cny": 0.072,
       "relay_min_output_cny": 0.2256
     },
@@ -1996,9 +1996,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/qwen3.8-omni-flash",
-      "relay_listed_sites": 179,
-      "relay_min_input_cny": 0.0804,
-      "relay_min_output_cny": 0.2519
+      "relay_listed_sites": 181,
+      "relay_min_input_cny": 0.0769,
+      "relay_min_output_cny": 0.0769
     },
     {
       "id": "qwen3.8-max",
@@ -2011,9 +2011,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/qwen3.8-max",
-      "relay_listed_sites": 970,
-      "relay_min_input_cny": 0.792,
-      "relay_min_output_cny": 2.376
+      "relay_listed_sites": 969,
+      "relay_min_input_cny": 0.78,
+      "relay_min_output_cny": 2.34
     },
     {
       "id": "qwen3.7-max",
@@ -2026,7 +2026,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-10-26T09:15:20.910Z",
       "page": "https://apiprice.club/model/qwen3.7-max",
-      "relay_listed_sites": 644,
+      "relay_listed_sites": 643,
       "relay_min_input_cny": 1.0746,
       "relay_min_output_cny": 3.2239
     },
@@ -2041,7 +2041,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-09T05:01:30.974Z",
       "page": "https://apiprice.club/model/qwen-max",
-      "relay_listed_sites": 189,
+      "relay_listed_sites": 192,
       "relay_min_input_cny": 0.8,
       "relay_min_output_cny": 3.2
     },
@@ -2056,9 +2056,9 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-09T05:01:30.974Z",
       "page": "https://apiprice.club/model/qwen3.5-flash",
-      "relay_listed_sites": 145,
-      "relay_min_input_cny": 0.1,
-      "relay_min_output_cny": 0.4
+      "relay_listed_sites": 146,
+      "relay_min_input_cny": 0.08,
+      "relay_min_output_cny": 0.32
     },
     {
       "id": "qwen-plus-2025-04-28",
@@ -2071,7 +2071,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-09T05:01:30.974Z",
       "page": "https://apiprice.club/model/qwen-plus-2025-04-28",
-      "relay_listed_sites": 43,
+      "relay_listed_sites": 45,
       "relay_min_input_cny": 0.32,
       "relay_min_output_cny": 3.2
     },
@@ -2086,7 +2086,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-09T05:01:30.974Z",
       "page": "https://apiprice.club/model/qwen-plus-2025-07-14",
-      "relay_listed_sites": 42,
+      "relay_listed_sites": 44,
       "relay_min_input_cny": 0.32,
       "relay_min_output_cny": 3.2
     },
@@ -2101,7 +2101,7 @@
       "usd_cny": 6.690327,
       "changed_at": "2026-12-09T05:01:30.974Z",
       "page": "https://apiprice.club/model/qwen-plus-2025-01-25",
-      "relay_listed_sites": 38,
+      "relay_listed_sites": 40,
       "relay_min_input_cny": 0.4,
       "relay_min_output_cny": 1
     },

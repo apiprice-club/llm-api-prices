@@ -1,11 +1,18 @@
 ---
-title: "大模型 API 价格表（2026-12-27）：141 个模型官方价和中转站标价"
-description: "GPT、Claude、Gemini 等 141 个模型的官方 API 价格和中转站公开标价，每天更新，数据可下载。"
+title: "大模型 API 价格表与中转站比价（2026-12-27）：141 个模型官方价和中转站标价 - APIPrice（API价格网）"
+description: "GPT、Claude、Gemini、DeepSeek 等 141 个模型的官方 API 价格和中转站公开标价，附中转站无赞助参考分排行、用户票选榜及真假/降智检测入口，每天更新。"
 ---
 
-# 大模型 API 价格表
+# 大模型 API 价格表（APIPrice · API价格网）
 
 数据日期 2026-12-27，来自 [APIPrice](https://apiprice.club/?utm_source=github&utm_medium=referral)，每天自动同步。141 个模型，8 家厂商。
+
+## 热门专题与在线工具
+
+- [API 中转站排行榜（100 分参考分 · 0 付费排名）](https://apiprice-club.github.io/llm-api-prices/api-zhongzhuanzhan-paihang/)
+- [Claude Code / Codex 编程 API 价格与中转站选型](https://apiprice-club.github.io/llm-api-prices/claude-code-codex-api/)
+- [API 中转站真假检测与降智指纹自测指南](https://apiprice-club.github.io/llm-api-prices/zhongzhuanzhan-zhenjia-jiance/)
+- [APIPrice 票选榜（中转站用户人气排行）](https://apiprice.cn/?utm_source=github&utm_medium=referral)
 
 ## 按厂商看
 
@@ -25,4 +32,4 @@ description: "GPT、Claude、Gemini 等 141 个模型的官方 API 价格和中�
 - 检测工具：[中转站真假检测](https://apiprice.club/relay/check?utm_source=github&utm_medium=referral)、[降智自测](https://apiprice.club/jiangzhi?utm_source=github&utm_medium=referral)，在浏览器里运行，Key 不上传。
 - Official prices are standard pay-as-you-go rates in USD per 1M tokens. Relay prices are self-published list prices in CNY and are not verified.
 
-[APIPrice 网页版](https://apiprice.club/?utm_source=github&utm_medium=referral) · [数据仓库](https://github.com/apiprice-club/llm-api-prices)
+[APIPrice（API价格网）](https://apiprice.club/?utm_source=github&utm_medium=referral) · [中转站票选榜](https://apiprice.cn/?utm_source=github&utm_medium=referral) · [数据仓库](https://github.com/apiprice-club/llm-api-prices)

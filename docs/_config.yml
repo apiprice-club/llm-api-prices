@@ -6,3 +6,6 @@ theme: jekyll-theme-primer
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+include:
+  - BingSiteAuth.xml
+  - googlee21810ff74b6740e.html
