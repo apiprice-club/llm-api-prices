@@ -1,21 +1,21 @@
 ---
-title: "DeepSeek API 价格表（2026-12-27）：6 个模型的官方价和中转站标价"
+title: "DeepSeek API 价格表（2026-12-28）：6 个模型的官方价和中转站标价"
 description: "DeepSeek 官方 API 价格：DeepSeek V4 Pro 输入 $1.32、输出 $3.96 每百万 token，共 6 个模型，附中转站在售家数和最低标价。每天更新。"
 permalink: /deepseek/
 ---
 
 # DeepSeek API 价格表
 
-截至 2026-12-27，DeepSeek 共 6 个模型。DeepSeek V4 Pro 输入 $1.32、输出 $3.96；官方输入价最低的是 DeepSeek Coder（$0.14），单位为每百万 token。
+截至 2026-12-28，DeepSeek 共 6 个模型。DeepSeek V4 Pro 输入 $1.32、输出 $3.96；官方输入价最低的是 DeepSeek Coder（$0.14），单位为每百万 token。
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1787 | ¥0.405 |
-| [DeepSeek Flash](https://apiprice.club/model/deepseek-flash?utm_source=github&utm_medium=referral) | $0.3 | $1.2 | $0.006 | 1M | 837 | ¥0.09 |
-| [DeepSeek V3.2](https://apiprice.club/model/deepseek-v3.2?utm_source=github&utm_medium=referral) | $0.28 | $0.4 | $0.028 | 164K | 229 | ¥0.389 |
-| [DeepSeek V3](https://apiprice.club/model/deepseek-v3?utm_source=github&utm_medium=referral) | $0.27 | $1.1 | $0.07 | 66K | 124 | ¥0.2 |
-| [DeepSeek R1](https://apiprice.club/model/deepseek-r1?utm_source=github&utm_medium=referral) | $0.55 | $2.19 | $0.14 | 66K | 108 | ¥0.7 |
-| [DeepSeek Coder](https://apiprice.club/model/deepseek-coder?utm_source=github&utm_medium=referral) | $0.14 | $0.28 | $0.014 | 128K | 20 | ¥0.056 |
+| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1797 | ¥0.405 |
+| [DeepSeek Flash](https://apiprice.club/model/deepseek-flash?utm_source=github&utm_medium=referral) | $0.3 | $1.2 | $0.006 | 1M | 840 | ¥0.0962 |
+| [DeepSeek V3.2](https://apiprice.club/model/deepseek-v3.2?utm_source=github&utm_medium=referral) | $0.28 | $0.4 | $0.028 | 164K | 232 | ¥0.351 |
+| [DeepSeek V3](https://apiprice.club/model/deepseek-v3?utm_source=github&utm_medium=referral) | $0.27 | $1.1 | $0.07 | 66K | 123 | ¥0.176 |
+| [DeepSeek R1](https://apiprice.club/model/deepseek-r1?utm_source=github&utm_medium=referral) | $0.55 | $2.19 | $0.14 | 66K | 107 | ¥0.7 |
+| [DeepSeek Coder](https://apiprice.club/model/deepseek-coder?utm_source=github&utm_medium=referral) | $0.14 | $0.28 | $0.014 | 128K | 20 | ¥0.0396 |
 
 每个模型的费用估算和同类对比：[APIPrice · DeepSeek 价格](https://apiprice.club/vendor/deepseek?utm_source=github&utm_medium=referral)
 

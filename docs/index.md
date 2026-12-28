@@ -1,11 +1,11 @@
 ---
-title: "大模型 API 价格表与中转站比价（2026-12-27）：141 个模型官方价和中转站标价 - APIPrice（API价格网）"
+title: "大模型 API 价格表与中转站比价（2026-12-28）：141 个模型官方价和中转站标价 - APIPrice（API价格网）"
 description: "GPT、Claude、Gemini、DeepSeek 等 141 个模型的官方 API 价格和中转站公开标价，附中转站无赞助参考分排行、用户票选榜及真假/降智检测入口，每天更新。"
 ---
 
 # 大模型 API 价格表（APIPrice · API价格网）
 
-数据日期 2026-12-27，来自 [APIPrice](https://apiprice.club/?utm_source=github&utm_medium=referral)，每天自动同步。141 个模型，8 家厂商。
+数据日期 2026-12-28，来自 [APIPrice](https://apiprice.club/?utm_source=github&utm_medium=referral)，每天自动同步。141 个模型，8 家厂商。
 
 ## 热门专题与在线工具
 

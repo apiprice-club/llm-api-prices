@@ -1,20 +1,20 @@
 ---
-title: "Kimi API 价格表（2026-12-27）：5 个模型的官方价和中转站标价"
+title: "Kimi API 价格表（2026-12-28）：5 个模型的官方价和中转站标价"
 description: "Moonshot AI 官方 API 价格：Kimi K3 输入 $3、输出 $15 每百万 token，共 5 个模型，附中转站在售家数和最低标价。每天更新。"
 permalink: /moonshot/
 ---
 
 # Kimi API 价格表
 
-截至 2026-12-27，Moonshot AI 共 5 个模型。Kimi K3 输入 $3、输出 $15；官方输入价最低的是 Kimi K2.7 Code（$0.95），单位为每百万 token。
+截至 2026-12-28，Moonshot AI 共 5 个模型。Kimi K3 输入 $3、输出 $15；官方输入价最低的是 Kimi K2.7 Code（$0.95），单位为每百万 token。
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1659 | ¥0.9 |
-| [Kimi K3.1 Pro](https://apiprice.club/model/kimi-k3.1-pro?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 1417 | ¥0.63 |
-| [Kimi K2.7 Code](https://apiprice.club/model/kimi-k2.7-code?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.19 | 262K | 851 | ¥0.39 |
-| [Kimi K3.1 Pro Highspeed](https://apiprice.club/model/kimi-k3.1-pro-highspeed?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 416 | ¥2 |
-| [Kimi K2.6](https://apiprice.club/model/kimi-k2.6?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.16 | 262K | 727 | ¥0.456 |
+| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1665 | ¥0.9 |
+| [Kimi K3.1 Pro](https://apiprice.club/model/kimi-k3.1-pro?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 1428 | ¥0.63 |
+| [Kimi K2.7 Code](https://apiprice.club/model/kimi-k2.7-code?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.19 | 262K | 858 | ¥0.39 |
+| [Kimi K3.1 Pro Highspeed](https://apiprice.club/model/kimi-k3.1-pro-highspeed?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 412 | ¥2 |
+| [Kimi K2.6](https://apiprice.club/model/kimi-k2.6?utm_source=github&utm_medium=referral) | $0.95 | $4 | $0.16 | 262K | 732 | ¥0.456 |
 
 每个模型的费用估算和同类对比：[APIPrice · Kimi 价格](https://apiprice.club/vendor/moonshot?utm_source=github&utm_medium=referral)
 
