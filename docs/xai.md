@@ -11,14 +11,14 @@ permalink: /xai/
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Grok 4.7](https://apiprice.club/model/grok-4.7?utm_source=github&utm_medium=referral) | $2 | $6 | $0.5 | 500K | 1577 | ¥0.176 |
-| [Grok 4.20 0309 Non Reasoning](https://apiprice.club/model/grok-4.20-0309-non-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 275 | ¥0.194 |
-| [Grok 4.20 0309 Reasoning](https://apiprice.club/model/grok-4.20-0309-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 270 | ¥0.225 |
-| [Grok 4.20 Non Reasoning](https://apiprice.club/model/grok-4.20-non-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 66 | ¥0.125 |
-| [Grok 4.20 Reasoning](https://apiprice.club/model/grok-4.20-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 65 | ¥0.125 |
-| [Grok 4.20 Multi Agent](https://apiprice.club/model/grok-4.20-multi-agent?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 62 | ¥0.15 |
-| [Grok 4.6](https://apiprice.club/model/grok-4.6?utm_source=github&utm_medium=referral) | $2 | $6 | $0.5 | 500K | 1626 | ¥0.176 |
-| [Grok 4.5](https://apiprice.club/model/grok-4.5?utm_source=github&utm_medium=referral) | $2 | $6 | $0.3 | 500K | 1476 | ¥0.176 |
-| [Grok 4.3](https://apiprice.club/model/grok-4.3?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 510 | ¥0.1 |
+| [Grok 4.20 0309 Non Reasoning](https://apiprice.club/model/grok-4.20-0309-non-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 267 | ¥0.2 |
+| [Grok 4.20 0309 Reasoning](https://apiprice.club/model/grok-4.20-0309-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 260 | ¥0.225 |
+| [Grok 4.20 Non Reasoning](https://apiprice.club/model/grok-4.20-non-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 61 | ¥0.125 |
+| [Grok 4.20 Reasoning](https://apiprice.club/model/grok-4.20-reasoning?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 60 | ¥0.125 |
+| [Grok 4.20 Multi Agent](https://apiprice.club/model/grok-4.20-multi-agent?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 57 | ¥0.15 |
+| [Grok 4.6](https://apiprice.club/model/grok-4.6?utm_source=github&utm_medium=referral) | $2 | $6 | $0.5 | 500K | 1618 | ¥0.176 |
+| [Grok 4.5](https://apiprice.club/model/grok-4.5?utm_source=github&utm_medium=referral) | $2 | $6 | $0.3 | 500K | 1470 | ¥0.176 |
+| [Grok 4.3](https://apiprice.club/model/grok-4.3?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 507 | ¥0.1 |
 | [Grok 4.20](https://apiprice.club/model/grok-4.20?utm_source=github&utm_medium=referral) | $1.25 | $2.5 | $0.2 | 1M | 7 | ¥0.188 |
 
 每个模型的费用估算和同类对比：[APIPrice · Grok 价格](https://apiprice.club/vendor/xai?utm_source=github&utm_medium=referral)

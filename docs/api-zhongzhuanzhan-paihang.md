@@ -20,13 +20,13 @@ permalink: /api-zhongzhuanzhan-paihang/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [GPT-6.3 Astra](https://apiprice.club/model/gpt-6.3-astra?utm_source=github&utm_medium=referral) | $8 | $40 | $0.4 | 922K | 2584 | ¥0.384 |
-| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2068 | ¥1.92 |
-| [Gemini 4 Carbon](https://apiprice.club/model/gemini-4-carbon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1793 | ¥0.78 |
+| [GPT-6.3 Astra](https://apiprice.club/model/gpt-6.3-astra?utm_source=github&utm_medium=referral) | $8 | $40 | $0.4 | 922K | 2607 | ¥0.384 |
+| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2077 | ¥1.92 |
+| [Gemini 4 Carbon](https://apiprice.club/model/gemini-4-carbon?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1790 | ¥0.821 |
 | [Grok 4.7](https://apiprice.club/model/grok-4.7?utm_source=github&utm_medium=referral) | $2 | $6 | $0.5 | 500K | 1577 | ¥0.176 |
-| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1797 | ¥0.405 |
-| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1665 | ¥0.9 |
-| [GLM-5.4](https://apiprice.club/model/glm-5.4?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1045 | ¥0.511 |
-| [Qwen4 Max](https://apiprice.club/model/qwen4-max?utm_source=github&utm_medium=referral) | $1.5 | $4.5 | $0.075 | 992K | 701 | ¥0.42 |
+| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1796 | ¥0.405 |
+| [Kimi K3](https://apiprice.club/model/kimi-k3?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 1668 | ¥0.9 |
+| [GLM-5.4](https://apiprice.club/model/glm-5.4?utm_source=github&utm_medium=referral) | $1.4 | $4.4 | $0.26 | 1M | 1064 | ¥0.511 |
+| [Qwen4 Max](https://apiprice.club/model/qwen4-max?utm_source=github&utm_medium=referral) | $1.5 | $4.5 | $0.075 | 992K | 710 | ¥0.5 |
 
 [← 返回大模型 API 价格总表](https://apiprice-club.github.io/llm-api-prices/)
