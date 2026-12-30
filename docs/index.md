@@ -1,11 +1,11 @@
 ---
-title: "大模型 API 价格表与中转站比价（2026-12-28）：141 个模型官方价和中转站标价 - APIPrice（API价格网）"
-description: "GPT、Claude、Gemini、DeepSeek 等 141 个模型的官方 API 价格和中转站公开标价，附中转站无赞助参考分排行、用户票选榜及真假/降智检测入口，每天更新。"
+title: "大模型 API 价格表与中转站比价（2026-12-30）：139 个模型官方价和中转站标价 - APIPrice（API价格网）"
+description: "GPT、Claude、Gemini、DeepSeek 等 139 个模型的官方 API 价格和中转站公开标价，附中转站无赞助参考分排行、用户票选榜及真假/降智检测入口，每天更新。"
 ---
 
 # 大模型 API 价格表（APIPrice · API价格网）
 
-数据日期 2026-12-28，来自 [APIPrice](https://apiprice.club/?utm_source=github&utm_medium=referral)，每天自动同步。141 个模型，8 家厂商。
+数据日期 2026-12-30，来自 [APIPrice](https://apiprice.club/?utm_source=github&utm_medium=referral)，每天自动同步。139 个模型，8 家厂商。
 
 ## 热门专题与在线工具
 
@@ -18,7 +18,7 @@ description: "GPT、Claude、Gemini、DeepSeek 等 141 个模型的官方 API �
 
 - [GPT API 价格（OpenAI）](https://apiprice-club.github.io/llm-api-prices/openai/)：53 个模型
 - [Claude API 价格（Anthropic）](https://apiprice-club.github.io/llm-api-prices/anthropic/)：22 个模型
-- [Gemini API 价格（Google）](https://apiprice-club.github.io/llm-api-prices/google/)：18 个模型
+- [Gemini API 价格（Google）](https://apiprice-club.github.io/llm-api-prices/google/)：16 个模型
 - [Grok API 价格（xAI）](https://apiprice-club.github.io/llm-api-prices/xai/)：10 个模型
 - [DeepSeek API 价格（DeepSeek）](https://apiprice-club.github.io/llm-api-prices/deepseek/)：6 个模型
 - [Kimi API 价格（Moonshot AI）](https://apiprice-club.github.io/llm-api-prices/moonshot/)：5 个模型
