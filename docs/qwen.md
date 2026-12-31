@@ -1,22 +1,22 @@
 ---
-title: "Qwen API 价格表（2026-12-30）：11 个模型的官方价和中转站标价"
+title: "Qwen API 价格表（2026-12-31）：11 个模型的官方价和中转站标价"
 description: "Alibaba Cloud 官方 API 价格：Qwen4 Max 输入 $1.5、输出 $4.5 每百万 token，共 11 个模型，附中转站在售家数和最低标价。每天更新。"
 permalink: /qwen/
 ---
 
 # Qwen API 价格表
 
-截至 2026-12-30，Alibaba Cloud 共 11 个模型。Qwen4 Max 输入 $1.5、输出 $4.5；官方输入价最低的是 Qwen3.5 Flash（$0.1），单位为每百万 token。
+截至 2026-12-31，Alibaba Cloud 共 11 个模型。Qwen4 Max 输入 $1.5、输出 $4.5；官方输入价最低的是 Qwen3.5 Flash（$0.1），单位为每百万 token。
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Qwen4 Max](https://apiprice.club/model/qwen4-max?utm_source=github&utm_medium=referral) | $1.5 | $4.5 | $0.075 | 992K | 720 | ¥0.5 |
-| [Qwen3.8 Flash](https://apiprice.club/model/qwen3.8-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.47 | $0.016 | 992K | 756 | ¥0.072 |
-| [Qwen3.8 Omni Flash](https://apiprice.club/model/qwen3.8-omni-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.47 | $0.016 | 992K | 185 | ¥0.0825 |
-| [Qwen3.8 Max](https://apiprice.club/model/qwen3.8-max?utm_source=github&utm_medium=referral) | $2 | $6 | $0.25 | 992K | 980 | ¥0.72 |
-| [Qwen3.7 Max](https://apiprice.club/model/qwen3.7-max?utm_source=github&utm_medium=referral) | $2.5 | $7.5 | $0.5 | 992K | 641 | ¥1.07 |
-| [Qwen Max](https://apiprice.club/model/qwen-max?utm_source=github&utm_medium=referral) | $1.6 | $6.4 | $0.32 | 31K | 193 | ¥0.8 |
-| [Qwen3.5 Flash](https://apiprice.club/model/qwen3.5-flash?utm_source=github&utm_medium=referral) | $0.1 | $0.4 | — | 992K | 145 | ¥0.075 |
+| [Qwen4 Max](https://apiprice.club/model/qwen4-max?utm_source=github&utm_medium=referral) | $1.5 | $4.5 | $0.075 | 992K | 723 | ¥0.5 |
+| [Qwen3.8 Flash](https://apiprice.club/model/qwen3.8-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.47 | $0.016 | 992K | 763 | ¥0.072 |
+| [Qwen3.8 Omni Flash](https://apiprice.club/model/qwen3.8-omni-flash?utm_source=github&utm_medium=referral) | $0.15 | $0.47 | $0.016 | 992K | 186 | ¥0.0825 |
+| [Qwen3.8 Max](https://apiprice.club/model/qwen3.8-max?utm_source=github&utm_medium=referral) | $2 | $6 | $0.25 | 992K | 980 | ¥0.738 |
+| [Qwen3.7 Max](https://apiprice.club/model/qwen3.7-max?utm_source=github&utm_medium=referral) | $2.5 | $7.5 | $0.5 | 992K | 636 | ¥1.08 |
+| [Qwen Max](https://apiprice.club/model/qwen-max?utm_source=github&utm_medium=referral) | $1.6 | $6.4 | $0.32 | 31K | 194 | ¥0.8 |
+| [Qwen3.5 Flash](https://apiprice.club/model/qwen3.5-flash?utm_source=github&utm_medium=referral) | $0.1 | $0.4 | — | 992K | 146 | ¥0.1 |
 | [Qwen Plus 2025 04 28](https://apiprice.club/model/qwen-plus-2025-04-28?utm_source=github&utm_medium=referral) | $0.4 | $1.2 | — | 129K | 44 | ¥0.32 |
 | [Qwen Plus 2025 07 14](https://apiprice.club/model/qwen-plus-2025-07-14?utm_source=github&utm_medium=referral) | $0.4 | $1.2 | — | 129K | 43 | ¥0.32 |
 | [Qwen Plus 2025 01 25](https://apiprice.club/model/qwen-plus-2025-01-25?utm_source=github&utm_medium=referral) | $0.4 | $1.2 | — | 129K | 39 | ¥0.4 |
