@@ -1,5 +1,5 @@
 ---
-title: "API 中转站真假检测与降智自测指南（2026-12-31）：浏览器直连，Key 不上传"
+title: "API 中转站真假检测与降智自测指南（2027-01-01）：浏览器直连，Key 不上传"
 description: "怎么测中转站的 Claude、GPT 是不是套壳假模型、有没有偷加提示词或降智？APIPrice 提供浏览器本地直连的协议真假检测与回答分布指纹检验。"
 permalink: /zhongzhuanzhan-zhenjia-jiance/
 ---
