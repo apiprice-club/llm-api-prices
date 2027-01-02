@@ -10,15 +10,15 @@ AI 编程工具（Claude Code、Codex CLI、Cursor、Cline）70%～90% 的输入
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2100 | ¥1.92 |
-| [Claude Opus 5.6](https://apiprice.club/model/claude-opus-5-6?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1779 | ¥0.918 |
-| [Claude Sonnet 5.6](https://apiprice.club/model/claude-sonnet-5-6?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 1665 | ¥0.45 |
-| [Claude Haiku 5.5](https://apiprice.club/model/claude-haiku-5-5?utm_source=github&utm_medium=referral) | $0.1 | $0.5 | $0.01 | 1M | 2060 | ¥0.021 |
-| [GPT-6.3 Astra](https://apiprice.club/model/gpt-6.3-astra?utm_source=github&utm_medium=referral) | $8 | $40 | $0.4 | 922K | 2713 | ¥0.384 |
-| [GPT-6.2 Sol](https://apiprice.club/model/gpt-6.2-sol?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 922K | 2722 | ¥0.108 |
+| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2105 | ¥1.92 |
+| [Claude Opus 5.6](https://apiprice.club/model/claude-opus-5-6?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1806 | ¥0.918 |
+| [Claude Sonnet 5.6](https://apiprice.club/model/claude-sonnet-5-6?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 1673 | ¥0.448 |
+| [Claude Haiku 5.5](https://apiprice.club/model/claude-haiku-5-5?utm_source=github&utm_medium=referral) | $0.1 | $0.5 | $0.01 | 1M | 2048 | ¥0.021 |
+| [GPT-6.3 Astra](https://apiprice.club/model/gpt-6.3-astra?utm_source=github&utm_medium=referral) | $8 | $40 | $0.4 | 922K | 2725 | ¥0.384 |
+| [GPT-6.2 Sol](https://apiprice.club/model/gpt-6.2-sol?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 922K | 2714 | ¥0.108 |
 | [GPT-6.1 Terra](https://apiprice.club/model/gpt-6.1-terra?utm_source=github&utm_medium=referral) | $1 | $5 | $0.05 | 922K | 2126 | ¥0.06 |
-| [GPT-5.4 Mini](https://apiprice.club/model/gpt-5.4-mini?utm_source=github&utm_medium=referral) | $0.75 | $4.5 | $0.075 | 272K | 819 | ¥0.0788 |
-| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1797 | ¥0.405 |
+| [GPT-5.4 Mini](https://apiprice.club/model/gpt-5.4-mini?utm_source=github&utm_medium=referral) | $0.75 | $4.5 | $0.075 | 272K | 818 | ¥0.0788 |
+| [DeepSeek V4 Pro](https://apiprice.club/model/deepseek-v4-pro?utm_source=github&utm_medium=referral) | $1.32 | $3.96 | $0.044 | 1M | 1794 | ¥0.405 |
 | [DeepSeek Flash](https://apiprice.club/model/deepseek-flash?utm_source=github&utm_medium=referral) | $0.3 | $1.2 | $0.006 | 1M | 861 | ¥0.09 |
 
 - 专项排行：[Claude Code 中转站排行](https://apiprice.club/relay/claude-code?utm_source=github&utm_medium=referral) · [Codex 中转站排行](https://apiprice.club/relay/codex?utm_source=github&utm_medium=referral)

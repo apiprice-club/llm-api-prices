@@ -10,28 +10,28 @@ permalink: /anthropic/
 
 | 模型 Model | 输入 Input | 输出 Output | 缓存 Cached | 上下文 Context | 中转站在售 | 中转最低标价（输入） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2100 | ¥1.92 |
-| [Claude Opus 5.6](https://apiprice.club/model/claude-opus-5-6?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1779 | ¥0.918 |
-| [Claude Sonnet 5.6](https://apiprice.club/model/claude-sonnet-5-6?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 1665 | ¥0.45 |
-| [Claude Haiku 5.5](https://apiprice.club/model/claude-haiku-5-5?utm_source=github&utm_medium=referral) | $0.1 | $0.5 | $0.01 | 1M | 2060 | ¥0.021 |
-| [Claude Mythos 5.2](https://apiprice.club/model/claude-mythos-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 147 | ¥0.96 |
-| [Claude Opus 5.5](https://apiprice.club/model/claude-opus-5-5?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 2521 | ¥0.6 |
-| [Claude Opus 5](https://apiprice.club/model/claude-opus-5?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2503 | ¥0.78 |
-| [Claude Sonnet 5](https://apiprice.club/model/claude-sonnet-5?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 2484 | ¥0.36 |
-| [Claude Opus 4.8](https://apiprice.club/model/claude-opus-4-8?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2452 | ¥0.816 |
-| [Claude Sonnet 5.5](https://apiprice.club/model/claude-sonnet-5-5?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 2380 | ¥0.346 |
-| [Claude Fable 5](https://apiprice.club/model/claude-fable-5?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 2365 | ¥1.8 |
-| [Claude Opus 4.6](https://apiprice.club/model/claude-opus-4-6?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2348 | ¥0.9 |
-| [Claude Opus 4.7](https://apiprice.club/model/claude-opus-4-7?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2346 | ¥0.75 |
-| [Claude Sonnet 4.6](https://apiprice.club/model/claude-sonnet-4-6?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 2287 | ¥0.48 |
-| [Claude Fable 5.1](https://apiprice.club/model/claude-fable-5-1?utm_source=github&utm_medium=referral) | $10 | $50 | $0.25 | 1M | 2240 | ¥2.1 |
-| [Claude Haiku 4.5](https://apiprice.club/model/claude-haiku-4-5?utm_source=github&utm_medium=referral) | $1 | $5 | $0.1 | 200K | 1392 | ¥0.18 |
-| [Claude Opus 4.5](https://apiprice.club/model/claude-opus-4-5?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 200K | 958 | ¥0.746 |
-| [Claude Sonnet 4.5](https://apiprice.club/model/claude-sonnet-4-5?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 906 | ¥0.27 |
-| [Claude Mythos 5](https://apiprice.club/model/claude-mythos-5?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 69 | ¥1 |
-| [Claude Mythos 5.1](https://apiprice.club/model/claude-mythos-5-1?utm_source=github&utm_medium=referral) | $10 | $50 | $0.25 | 1M | 64 | ¥0.6 |
-| [Claude Opus 4.1](https://apiprice.club/model/claude-opus-4-1?utm_source=github&utm_medium=referral) | $15 | $75 | $1.5 | 200K | 49 | ¥1.8 |
-| [Claude Mythos Preview](https://apiprice.club/model/claude-mythos-preview?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 39 | ¥1.1 |
+| [Claude Fable 5.2](https://apiprice.club/model/claude-fable-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 2105 | ¥1.92 |
+| [Claude Opus 5.6](https://apiprice.club/model/claude-opus-5-6?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 1806 | ¥0.918 |
+| [Claude Sonnet 5.6](https://apiprice.club/model/claude-sonnet-5-6?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 1673 | ¥0.448 |
+| [Claude Haiku 5.5](https://apiprice.club/model/claude-haiku-5-5?utm_source=github&utm_medium=referral) | $0.1 | $0.5 | $0.01 | 1M | 2048 | ¥0.021 |
+| [Claude Mythos 5.2](https://apiprice.club/model/claude-mythos-5-2?utm_source=github&utm_medium=referral) | $8 | $40 | $0.2 | 1M | 146 | ¥0.96 |
+| [Claude Opus 5.5](https://apiprice.club/model/claude-opus-5-5?utm_source=github&utm_medium=referral) | $4 | $20 | $0.2 | 1M | 2510 | ¥0.6 |
+| [Claude Opus 5](https://apiprice.club/model/claude-opus-5?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2494 | ¥0.78 |
+| [Claude Sonnet 5](https://apiprice.club/model/claude-sonnet-5?utm_source=github&utm_medium=referral) | $2 | $10 | $0.2 | 1M | 2477 | ¥0.36 |
+| [Claude Opus 4.8](https://apiprice.club/model/claude-opus-4-8?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2443 | ¥0.816 |
+| [Claude Sonnet 5.5](https://apiprice.club/model/claude-sonnet-5-5?utm_source=github&utm_medium=referral) | $2 | $10 | $0.1 | 1M | 2367 | ¥0.346 |
+| [Claude Fable 5](https://apiprice.club/model/claude-fable-5?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 2359 | ¥1.8 |
+| [Claude Opus 4.6](https://apiprice.club/model/claude-opus-4-6?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2333 | ¥0.9 |
+| [Claude Opus 4.7](https://apiprice.club/model/claude-opus-4-7?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 1M | 2333 | ¥0.75 |
+| [Claude Sonnet 4.6](https://apiprice.club/model/claude-sonnet-4-6?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 2275 | ¥0.48 |
+| [Claude Fable 5.1](https://apiprice.club/model/claude-fable-5-1?utm_source=github&utm_medium=referral) | $10 | $50 | $0.25 | 1M | 2230 | ¥2.1 |
+| [Claude Haiku 4.5](https://apiprice.club/model/claude-haiku-4-5?utm_source=github&utm_medium=referral) | $1 | $5 | $0.1 | 200K | 1382 | ¥0.18 |
+| [Claude Opus 4.5](https://apiprice.club/model/claude-opus-4-5?utm_source=github&utm_medium=referral) | $5 | $25 | $0.5 | 200K | 954 | ¥0.746 |
+| [Claude Sonnet 4.5](https://apiprice.club/model/claude-sonnet-4-5?utm_source=github&utm_medium=referral) | $3 | $15 | $0.3 | 1M | 897 | ¥0.27 |
+| [Claude Mythos 5](https://apiprice.club/model/claude-mythos-5?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 71 | ¥1 |
+| [Claude Mythos 5.1](https://apiprice.club/model/claude-mythos-5-1?utm_source=github&utm_medium=referral) | $10 | $50 | $0.25 | 1M | 65 | ¥0.7 |
+| [Claude Opus 4.1](https://apiprice.club/model/claude-opus-4-1?utm_source=github&utm_medium=referral) | $15 | $75 | $1.5 | 200K | 48 | ¥1.8 |
+| [Claude Mythos Preview](https://apiprice.club/model/claude-mythos-preview?utm_source=github&utm_medium=referral) | $10 | $50 | $1 | 1M | 38 | ¥1.1 |
 
 每个模型的费用估算和同类对比：[APIPrice · Claude 价格](https://apiprice.club/vendor/anthropic?utm_source=github&utm_medium=referral)
 
